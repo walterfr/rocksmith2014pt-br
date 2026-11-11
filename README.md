@@ -54,6 +54,24 @@ A tradução já passou por revisões automáticas, mas alguns textos podem fica
 
 Qualquer pessoa pode contribuir sugerindo melhorias nos textos! Consulte o arquivo [CONTRIBUTING.md](CONTRIBUTING.md) para saber como corrigir um texto e enviar sua contribuição.
 
+## 💖 Apoie o projeto
+
+A tradução do Rocksmith 2014 Remastered é gratuita e de código aberto. Se ela te ajudou, considere apoiar o desenvolvimento — qualquer contribuição ajuda a manter e melhorar o projeto:
+
+- ❤️ [GitHub Sponsors](https://github.com/sponsors/walterfr)
+- ☕ [Ko-fi](https://ko-fi.com/walterfr)
+- ☕ [Buy Me a Coffee](https://buymeacoffee.com/walterfr)
+
+### Pix (Brasil)
+
+Escaneie o QR code no app do seu banco, ou use a chave copia e cola abaixo:
+
+![Pix QR Code](https://raw.githubusercontent.com/walterfr/UltraStarKaraokeMaker/main/docs/pix-qr.png)
+
+```text
+00020101021126400014br.gov.bcb.pix0118walterfr@gmail.com5204000053039865802BR5915WALTER REBOUCAS6009FORTALEZA62070503***63045603
+```
+
 ## ⚠️ Isenção de Responsabilidade
 
 Este projeto é feito por fãs e não possui qualquer vínculo com a Ubisoft ou a Steam. Modificar arquivos do jogo é por sua conta e risco, mas este mod afeta **apenas os textos de interface** e não altera nada relacionado a progresso, conquistas ou proteção anti-trapaça.

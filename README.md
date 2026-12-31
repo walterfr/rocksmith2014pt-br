@@ -9,28 +9,29 @@ Este projeto traduziu mais de 20.000 linhas de texto, menus, missões, lições 
 
 ## 🆕 Versão mais recente
 
-A versão [v2.1.0](https://github.com/walterfr/rocksmith2014pt-br/releases/tag/v2.1.0) unifica o trabalho da comunidade:
+A versão [v2.1.1](https://github.com/walterfr/rocksmith2014pt-br/releases/tag/v2.1.1) traz um instalador que preserva as músicas do disco. Os textos são os mesmos da v2.1.0.
+
+A versão [v2.1.0](https://github.com/walterfr/rocksmith2014pt-br/releases/tag/v2.1.0) unificou o trabalho da comunidade:
 - Incorporação da massiva revisão de **~15.600 linhas** (reescrita natural de lições, tutoriais, falas do narrador e descrições técnicas) contribuída pelo usuário [LoadedWaif (u/LongjumpingLimit9141)](https://www.reddit.com/user/LongjumpingLimit9141/) no Reddit.
 - Restauração de nomes oficiais de equipamentos, pedais, modelos de guitarras e marcas (*Marshall*, *Orange*, *Epiphone*, *Gibson*, *Rocksmith*, *Guitarcade*).
 - Refinamento de terminologias e correções cirúrgicas de jargões musicais (*headstock*, *pino da correia*, *corda solta*, *FUNK DE ESTÚDIO*, zonas de afinação).
 
 ## 📥 Como Instalar
 
-A forma mais fácil de instalar a tradução é baixar o arquivo já compilado (`cache.psarc`) na aba de Releases do GitHub.
+O instalador troca **somente os textos** dentro do `cache.psarc` do seu próprio jogo e guarda o original em `cache.psarc.backup`. Se você usa o RSMods, ele também é sincronizado.
 
 1. Acesse a aba de **[Releases](https://github.com/walterfr/rocksmith2014pt-br/releases)**.
-2. Baixe o arquivo `cache.psarc` da versão mais recente.
-3. Vá até o diretório de instalação do seu Rocksmith 2014 na Steam. O padrão é:
-   `C:\Program Files (x86)\Steam\steamapps\common\Rocksmith2014`
-4. **IMPORTANTE:** Faça um backup do seu `cache.psarc` original (renomeie para `cache.psarc.backup`).
-5. Cole o arquivo `cache.psarc` baixado dentro da pasta, substituindo o original.
+2. Baixe o arquivo `rocksmith2014pt-br-instalador-*.zip` da versão mais recente.
+3. Extraia o ZIP **inteiro** para uma pasta qualquer.
+4. Feche o jogo e dê dois cliques em `Instalar.bat`. A pasta do jogo é localizada automaticamente.
+5. **Já usava o `cache.psarc` pronto das versões até a v2.1.0?** Ele pode fazer sumir músicas do disco (como *Everlong*). Antes de instalar, deixe o seu original na pasta do jogo com o nome `cache.psarc.backup`. Se não tiver mais o original, use *Verificar integridade dos arquivos* na Steam.
 6. **Configuração de Idioma na Steam (Obrigatório):**
    - Na sua Biblioteca Steam, clique com o botão direito em **Rocksmith 2014 Edition - Remastered** e vá em **Propriedades**.
    - Na aba **Geral** (ou **Idioma**), selecione **Espanhol (Espanha)**.
    - *(A tradução substitui intencionalmente a coluna de espanhol para não quebrar os hooks e a compatibilidade do RSMods. Se deixar em inglês na Steam, o jogo abrirá em inglês).*
 7. Inicie o jogo. Ele estará 100% em Português do Brasil!
 
-*(Nota: Certifique-se de que o jogo não esteja rodando antes de substituir o arquivo).*
+*(Para desinstalar: apague o `cache.psarc` e renomeie `cache.psarc.backup` para `cache.psarc`. Com RSMods, faça o mesmo com `RSMods\CustomMods\maingame.csv.backup`).*
 
 ## 🎸 Status da Tradução
 
